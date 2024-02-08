@@ -1,0 +1,39 @@
+/*DEPRECIATED*/
+.nextto{
+    display: inline-block;
+    width: 30%;
+  }
+
+/* For Seperating the Author Selector Section, Story Section, and Comment Section */
+  .box {
+    width: 400px; /* Set your desired width */
+    height: 400px; /* Set your desired height */
+    border: 2px solid #000000; /* Set your desired background color */
+    /* Add any other styling properties as needed */
+    display: inline-block;
+    vertical-align: top;
+}
+
+/* For non body text inputs */
+.textbox {
+  width: 100%; /* Make the text box take the full width of the box */
+  box-sizing: border-box; /* Include border in width and height */
+  justify-content: center; /* Horizontally center the textarea */
+}
+
+/* for body text inputs */
+.talltextbox {
+  width: 100%; /* Make the text box take the full width of the box */
+  height: 100px;
+  box-sizing: border-box; /* Include border in width and height */
+  vertical-align: top;
+  text-align: left;
+  
+}
+
+/* For any selection box */
+.select {
+  width: 80%; /* Make the text box take the full width of the box */
+  box-sizing: border-box; /* Include border in width and height */
+  justify-content: center; /* Horizontally center the textarea */
+}

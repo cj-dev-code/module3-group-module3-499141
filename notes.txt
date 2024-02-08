@@ -1,0 +1,96 @@
+---------------
+Q&A
+
+
+Q: Why can't I select into outfile? i keep getting a perms error, but i already have given file *.* to "joseph"@'localhost'
+A:? 
+
+Q: Why does my registration accept empty usernames and passwords as valid credentials?
+A: Probably because null strings are considered set data.
+
+Q: Do I need to filter the password input on the login page?
+A: ?
+
+Q: How do i get my story content to show up next to my story selection box?
+A: ?
+
+Q: Can XSS Attacks occur via selection forms? I don't think so, but I don't know for sure...
+A: No.
+
+⚠️⚠️⚠️
+
+Q: How to filter input for story/comment title/bodies?
+A: ?
+⚠️⚠️⚠️
+
+---------------
+Notes
+💡Add Author somewhere to stories and comments. Maybe in a label?
+💡View All Your Stories Button
+💡View All Your Comments Button
+
+- Added a token to each page to ensure a token exists to validate each form.
+- I'm unsatisfied with the Existance of the "New Story" and "New Comment" options in the guest view, but I don't think it's worth the time to fix.
+
+---------------
+❗Before Submission:
+    I think queries are correct, but double check
+    Ask if database.php needs to pass w3c, and if so, how 
+    Ask what login details are required
+    Add a foreign key to the post & comment tables for ownerid->credential(userid) on delete cascade
+    Fix the registration failed page for duplicate username
+    ❗Since we got hacked, retest everything. However, basic functionality seems restored. Database is currently backed up.
+    
+1. MySQL Queries (25 points)
+    ✅Screenshot proving MySQL server runs on my instance
+    ✅SHOW CREATE TABLE command's output for each table is loaded in an associated tablename.sql file
+    ⚠️The output of each of the five queries is correct. (3 points each)
+2. News Site (60 Points):
+    User Management:
+        ✅A session is created when the user logs in 
+        ✅New users can register
+        ✅Passwords are hashed, salted, and checked securely.
+        ✅Users can log out
+        ✅User can edit/delete own stories but not stories of anyone else
+    Story and Comment Management:
+        ✅Relational Database Configured with correct data types and foreign keys
+        ✅Stories can be posted
+        ✅A link can be associated with each story and gets stored in a seperate db field from the story
+        ✅Comments can be posted in association with a story
+        ✅Stories can be edited and deleted
+        ✅Comments can be edited and deleted
+    Best Practices:
+        ✅Code is well formatted and easy to read, with proper commenting
+            ✅database.php
+            ✅login.php
+            ✅register.php
+            ✅styles.css - unable to comment
+            ✅view.php
+        ✅Safe from SQL Injection attacks (Only Prepared Queries)
+        ✅FIEO compliant
+        ⚠️W3C Passing
+            ⚠️database.php
+            ✅login.php
+            ✅register.php
+            ✅styles.css
+            ✅view.php
+        ✅CSRF tokens are passed when creating, editing, and deleting comments and stories 
+    Usability:
+        ✅Site is intuitive to use and navigate
+        ✅Site is visually appealing 
+3. Creative Portion (15 points)
+    Aesthetics:
+        ✅Added boxes for each part of the page (30m)
+    Functions:
+        ✅Added Author Disclosure to Story and Comments (30m)
+        ✅Added Author Filter for Stories (30m)
+        ✅Added Author Filter for Comments (1hr)
+
+
+
+
+
+
+---------------
+Emojis
+⚠️✅❌❗
