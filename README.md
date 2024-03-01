@@ -26,3 +26,7 @@ Creative Portion (15 Points):
             wustl_1, T7Y<L[3*P2M!/Z6{H=R_5-
             wustl_2, W+7@L]J$Q"CV;EG=Z9*U6Y
     ❗Checked for sufficient difficulty by Kathleen Weng
+
+
+grading:
+full points
